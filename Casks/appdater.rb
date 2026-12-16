@@ -1,6 +1,6 @@
 cask "appdater" do
-  version "0.55.0"
-  sha256 "3bcb2e3d96a91632f33130b6634ebf067fb92003d83a03847e4799864c156ec9"
+  version "0.56.0"
+  sha256 "117ed1c6bafe71b6605c75e25e818d69be7fd809312b215850be2bc6a0b081c8"
 
   url "https://www.morpheus-apps.de/appdater/download/AppDater-#{version}-Universal.dmg"
   name "AppDater"
