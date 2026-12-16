@@ -4,7 +4,7 @@ cask "appdater" do
 
   url "https://morpheus-apps.de/appdater/download/AppDater-#{version}-Universal.dmg"
   name "AppDater"
-  desc "Finds and installs updates for your Mac apps"
+  desc "Finds and installs updates for installed apps"
   homepage "https://www.morpheus-apps.de/appdater/"
 
   livecheck do
@@ -13,7 +13,7 @@ cask "appdater" do
   end
 
   auto_updates true
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "AppDater.app"
 
