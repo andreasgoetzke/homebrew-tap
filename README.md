@@ -7,7 +7,11 @@ Installation entries for Homebrew. Contains no source code – only references t
 ## AppDater
 
 ```sh
-brew install --cask andreasgoetzke/tap/appdater
+brew tap andreasgoetzke/tap
+brew trust --cask andreasgoetzke/tap/appdater
+brew install --cask appdater
 ```
+
+Homebrew lädt Einträge aus Taps außerhalb des offiziellen Katalogs erst nach `brew trust`. / Homebrew only loads entries from taps outside its official catalog after `brew trust`.
 
 AppDater aktualisiert sich danach selbst; `brew upgrade` ist nicht nötig. / AppDater then updates itself; `brew upgrade` is not needed.
